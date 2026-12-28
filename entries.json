@@ -52,7 +52,8 @@
   ["https://huggingface.co/datasets/bezir/IFEval_tr", "IFEval in Turkish"],
   ["https://huggingface.co/datasets/CohereLabs/Global-MMLU", "MMLU in many languages, Turkish included"],
   ["https://github.com/saidsurucu/TRLawBench", "Questions on Turkish law"],
-  ["https://github.com/alidoganerr/turkic-token-tax", "How many more tokens Turkish and other Turkic languages take than English, per tokenizer"]
+  ["https://github.com/alidoganerr/turkic-token-tax", "How many more tokens Turkish and other Turkic languages take than English, per tokenizer"],
+  ["https://github.com/umterden/turkce-sinavi", "85 questions on suffixes, spelling, idioms, alphabetical order and syllabic verse, with raw answers of four open models"]
  ]},
  {"section": "Datasets", "items": [
   ["https://huggingface.co/datasets/ytu-ce-cosmos/Cosmos-Turkish-Corpus-v1.0", "Turkish pretraining corpus"],

@@ -73,6 +73,7 @@ For a longer list of Turkish models and papers, see [awesome-turkish-language-mo
 | [CohereLabs/Global-MMLU](https://huggingface.co/datasets/CohereLabs/Global-MMLU) | MMLU in many languages, Turkish included | apache-2.0 | 2025-08 |
 | [saidsurucu/TRLawBench](https://github.com/saidsurucu/TRLawBench) | Questions on Turkish law | - | 2026-07 |
 | [alidoganerr/turkic-token-tax](https://github.com/alidoganerr/turkic-token-tax) | How many more tokens Turkish and other Turkic languages take than English, per tokenizer | MIT | 2026-12 |
+| [umterden/turkce-sinavi](https://github.com/umterden/turkce-sinavi) | 85 questions on suffixes, spelling, idioms, alphabetical order and syllabic verse, with raw answers of four open models | CC-BY-4.0 | 2026-12 |
 
 ## Datasets
 
